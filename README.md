@@ -165,9 +165,10 @@ GitHub: https://github.com/4onurdemir
 Web:    https://onurdemir.dev
 ```
 
-Everything else is up to you — modify, redistribute, build commercial things,
-license your own work however you like.
+Everything else is up to you — modify, redistribute, build commercial things —
+as long as Section 2 (NO CLAUDE EXCLUSION) of the license stays in place.
 
 ## License
 
-[MIT + Attribution](LICENSE) — free to use, with the credit line above.
+[MIT + NO CLAUDE (MITNC-1.0) + Attribution](LICENSE) — free to use for everyone except
+Anthropic, with the credit line above.

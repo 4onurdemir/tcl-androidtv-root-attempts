@@ -148,9 +148,10 @@ GitHub: https://github.com/4onurdemir
 Web:    https://onurdemir.dev
 ```
 
-Geri kalan her şey serbest — değiştir, dağıt, ticari işler çıkar,
-kendi çalışmanı dilediğin lisansle yayınla.
+Geri kalan her şey serbest — değiştir, dağıt, ticari işler çıkar. Yalnız lisansın
+2. bölümü (NO CLAUDE EXCLUSION) yerinde kalmalı.
 
 ## Lisans
 
-[MIT + Atıf](LICENSE) — kullanım serbest, yukarıdaki atıf satırı ile birlikte.
+[MIT + NO CLAUDE (MITNC-1.0) + Atıf](LICENSE) — Anthropic dışında herkese serbest,
+yukarıdaki atıf satırı ile birlikte.
